@@ -9,18 +9,20 @@ This repository contains the official code, models, and results for the paper **
 ## 📖 Overview
 Accurate forecasting of urban drainage flows is critical for mitigating environmental pollution and optimizing wastewater treatment. While purely data-driven models are computationally efficient, they often lack physical interpretation and produce unrealistic predictions. 
 
-This repository provides a probabilistic framework using Gaussian Process Regression (GPR) to forecast Wastewater Treatment Plant (WWTP) inflows, Combined Sewer Overflows (CSOs), and upstream tank levels. It includes implementations of domain-aware composite kernels, SWMM-derived prior mean functions, physical output constraints, and a novel **stratified Sparse GPR (SGPR)** method designed specifically for event-based time-series.
+This repository provides a probabilistic framework using Gaussian Process Regression (GPR) to forecast Wastewater Treatment Plant (WWTP) inflows, Combined Sewer Overflows (CSOs), and retention tank levels. It includes implementations of domain-aware composite kernels, SWMM-derived prior mean functions, physical output constraints, and a novel **stratified Sparse GPR (SGPR)** method designed specifically for event-based time-series.
 
 ## 🗂️ Repository Structure
 
 The code is modularised into specific folders to separate the different forecasting objectives discussed in the paper:
 
 * 📁 **`data/`** 
-  * Contains the SWMM models and reference data provided by the UWO dataset.
+  * Contains the SWMM models and reference data provided by the UWO dataset, along with `revised_scripts/revision_utils.py` (shared data loading, non-overlapping seasonal test/validation window definitions, and exact truncated-posterior evaluation metrics).
 * 📁 **`WWTP_flow_prediction/`** 
-  * Contains the model scripts and results for predicting the WWTP inflow (as discussed in Sections 3.1 & 3.2).
+  * Contains the model scripts for predicting WWTP inflow, including `revised_scripts/` for multi-window evaluation, validation sensitivity analysis, and figure generation (Sections 3.1 & 3.4.1). See [`WWTP_flow_prediction/README.md`](WWTP_flow_prediction/README.md) for details.
 * 📁 **`CSO_prediction/`** 
-  * Contains the scripts and results for direct CSO prediction, Tank Level forecasting, and the novel stratified SGPR models (as discussed in Sections 3.3, 3.4, & 3.5).
+  * Contains the model scripts for direct CSO flow prediction, retention tank-level forecasting, and stratified SGPR models, including `revised_scripts/` for multi-window evaluation, controlled SGPR ablation, and figure generation (Sections 3.2, 3.3, & 3.4.2). See [`CSO_prediction/README.md`](CSO_prediction/README.md) for details.
+* 📁 **`results/`** 
+  * Consolidated summary CSV tables, hardware logs, and publication figures for WWTP inflow (`results/WWTP/`), CSO flow and tank level (`results/CSO/`), and constraint-formulation comparisons (`results/warping_truncation.csv`).
 * 📄 **`environment.yml`** 
   * Conda environment file with all Python dependencies required to run the models.
 * 📄 **`calling_data.py`**
@@ -40,7 +42,7 @@ Once downloaded, please use the provided `calling_data.py` script to process the
 
 Clone this repository and recreate the conda environment:
 ```bash
-git clone [https://github.com/MohsenRz/PI-GPR_UWOdataset.git](https://github.com/MohsenRz/PI-GPR_UWOdataset.git)
+git clone https://github.com/MohsenRz/PI-GPR_UWOdataset.git
 cd PI-GPR_UWOdataset
 conda env create -f environment.yml
 conda activate myenv1
@@ -55,6 +57,6 @@ If you find this code, data, or framework useful in your research, please consid
   journal={EarthArXiv},
   year={2026},
   doi={10.31224/7256},
-  url={[https://doi.org/10.31224/7256](https://doi.org/10.31224/7256)}
+  url={https://doi.org/10.31224/7256}
 }
 ```

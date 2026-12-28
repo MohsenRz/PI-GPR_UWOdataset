@@ -3,23 +3,29 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 import sys
-import os # <-- ADDED IMPORT
+import os 
+from pathlib import Path
 
 # --- CONFIGURATION ---
-# !!! Change this to the actual path of your SQLite file
-DB_FILE = 'data_uwo_2019.sqlite' 
+DB_FILE = (
+    r"C:\Users\mr861\OneDrive - University of Exeter\Desktop"
+    r"\PhD_models\model_Faf\data\RAW_data\data_uwo_2021.sqlite"
+)
 TABLE_NAME = 'signal' # The table name you confirmed
-OUTPUT_DIR = 'pickled_data' # <-- ADDED: Directory to store .pkl files
+OUTPUT_DIR = (
+    r"C:\Users\mr861\OneDrive - University of Exeter\Desktop"
+    r"\PhD_models\model_Faf\data\RAW_data\pickled_data"
+)  # <-- ADDED: Directory to store .pkl files
 
 # IDs you want to filter by
-Snesor_name = "bn_r04_airport_speck" 
-VARIABLE_ID = 20 # variable_id=4 for flow, =6 for water level, =8 for bucket content, =20 rain intensity
-SOURCE_ID = 4   # source_id: the sensor's ID      ### get it from SOURCE dataset 
+SENSOR_NAME = "bl_lm073_607sbw_kempttalerstr" 
+VARIABLE_ID = 6 # variable_id=4 for flow, =6 for water level, =8 for bucket content, =20 rain intensity
+SOURCE_ID = 87   # source_id: the sensor's ID      ### get it from SOURCE dataset 
 
 
 # The time period you want to query
-START_TIME = '2019-01-01 00:00:00'
-END_TIME = '2019-12-31 23:59:59'
+START_TIME = '2021-01-01 00:00:00'
+END_TIME = '2021-12-31 23:59:59'
 # --- END CONFIGURATION ---
 
 def fetch_data_by_source(db_path, table, variable, source, start, end):
@@ -135,7 +141,7 @@ if __name__ == "__main__":
         # Create a descriptive filename
         start_date = START_TIME[:10]
         end_date = END_TIME[:10]
-        filename = f"sensor_{Snesor_name}_{start_date}_to_{end_date}.pkl"
+        filename = f"sensor_{SENSOR_NAME}_{start_date}_to_{end_date}.pkl"
         output_path = os.path.join(OUTPUT_DIR, filename)
         
         try:

@@ -1,0 +1,10 @@
+{
+  "platform": "Windows-11-10.0.26100-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+  "cpu_count_logical": "12",
+  "python_version": "3.12.7",
+  "ram_gb": "31.6",
+  "tensorflow_version": "2.21.0",
+  "gpu_devices": "CPU only",
+  "gpflow_version": "2.9.2"
+}

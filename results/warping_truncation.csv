@@ -1,0 +1,7 @@
+comparison between global and local constraints 							comparison between sampling and numerical methods 				
+	WARPING		TRUNCATION					GHQ		MC	
+train period (days)	execution time (s)	MAE	execution time (s)	MAE			train (days)	MAE	Coverage	MAE	Coverage
+10	11	15.94	8	15.52			30	10.18	97.71	10.19	97.71
+30	256	10.18	198	10.19			58.7	15.23	91.06	15.22	91.06
+45	682	12.67	361	12.37			17.2	9.76	97.71	9.77	97.92
+58.7	1341	15.23	1347	15.27							

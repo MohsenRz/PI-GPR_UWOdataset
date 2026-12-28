@@ -1,0 +1,51 @@
+Window_ID,Label,Variant,Prob_Threshold,Obs_Events,Alarm_Events,Hits,Misses,False_Alarm_Events,False_Alarm_Steps,Mean_Lead_Time_min,Max_Prob_Test
+T1_2019_Autumn,2019 Autumn (Main 1),"Constrained_[0,3800]",0.05,0,4,0,0,4,5,,0.11778952745526361
+T1_2019_Autumn,2019 Autumn (Main 1),"Constrained_[0,3800]",0.1,0,1,0,0,1,1,,0.11778952745526361
+T1_2019_Autumn,2019 Autumn (Main 1),"Constrained_[0,3800]",0.2,0,0,0,0,0,0,,0.11778952745526361
+T1_2019_Autumn,2019 Autumn (Main 1),"Constrained_[0,3800]",0.3,0,0,0,0,0,0,,0.11778952745526361
+T1_2019_Autumn,2019 Autumn (Main 1),"Constrained_[0,3800]",0.5,0,0,0,0,0,0,,0.11778952745526361
+T1_2019_Autumn,2019 Autumn (Main 1),Unconstrained,0.05,0,4,0,0,4,5,,0.13767524201720116
+T1_2019_Autumn,2019 Autumn (Main 1),Unconstrained,0.1,0,1,0,0,1,1,,0.13767524201720116
+T1_2019_Autumn,2019 Autumn (Main 1),Unconstrained,0.2,0,0,0,0,0,0,,0.13767524201720116
+T1_2019_Autumn,2019 Autumn (Main 1),Unconstrained,0.3,0,0,0,0,0,0,,0.13767524201720116
+T1_2019_Autumn,2019 Autumn (Main 1),Unconstrained,0.5,0,0,0,0,0,0,,0.13767524201720116
+T2_2021_Spring,2021 Spring (Main 2),"Constrained_[0,3800]",0.05,1,1,1,0,0,39,150.0,0.9772700206167972
+T2_2021_Spring,2021 Spring (Main 2),"Constrained_[0,3800]",0.1,1,1,1,0,0,36,135.0,0.9772700206167972
+T2_2021_Spring,2021 Spring (Main 2),"Constrained_[0,3800]",0.2,1,1,1,0,0,32,135.0,0.9772700206167972
+T2_2021_Spring,2021 Spring (Main 2),"Constrained_[0,3800]",0.3,1,1,1,0,0,11,-105.0,0.9772700206167972
+T2_2021_Spring,2021 Spring (Main 2),"Constrained_[0,3800]",0.5,1,1,1,0,0,4,-120.0,0.9772700206167972
+T2_2021_Spring,2021 Spring (Main 2),Unconstrained,0.05,1,1,1,0,0,39,150.0,0.9996641623286411
+T2_2021_Spring,2021 Spring (Main 2),Unconstrained,0.1,1,1,1,0,0,38,150.0,0.9996641623286411
+T2_2021_Spring,2021 Spring (Main 2),Unconstrained,0.2,1,1,1,0,0,34,135.0,0.9996641623286411
+T2_2021_Spring,2021 Spring (Main 2),Unconstrained,0.3,1,1,1,0,0,29,-105.0,0.9996641623286411
+T2_2021_Spring,2021 Spring (Main 2),Unconstrained,0.5,1,1,1,0,0,9,-105.0,0.9996641623286411
+T3_2020_Winter,2020 Winter (Feb 25-29),"Constrained_[0,3800]",0.05,1,2,1,0,1,12,-75.0,0.14105173863663267
+T3_2020_Winter,2020 Winter (Feb 25-29),"Constrained_[0,3800]",0.1,1,1,1,0,0,0,-105.0,0.14105173863663267
+T3_2020_Winter,2020 Winter (Feb 25-29),"Constrained_[0,3800]",0.2,1,0,0,1,0,0,,0.14105173863663267
+T3_2020_Winter,2020 Winter (Feb 25-29),"Constrained_[0,3800]",0.3,1,0,0,1,0,0,,0.14105173863663267
+T3_2020_Winter,2020 Winter (Feb 25-29),"Constrained_[0,3800]",0.5,1,0,0,1,0,0,,0.14105173863663267
+T3_2020_Winter,2020 Winter (Feb 25-29),Unconstrained,0.05,1,2,1,0,1,12,-75.0,0.3012968130453234
+T3_2020_Winter,2020 Winter (Feb 25-29),Unconstrained,0.1,1,1,1,0,0,0,-105.0,0.3012968130453234
+T3_2020_Winter,2020 Winter (Feb 25-29),Unconstrained,0.2,1,1,1,0,0,0,-120.0,0.3012968130453234
+T3_2020_Winter,2020 Winter (Feb 25-29),Unconstrained,0.3,1,1,1,0,0,0,-120.0,0.3012968130453234
+T3_2020_Winter,2020 Winter (Feb 25-29),Unconstrained,0.5,1,0,0,1,0,0,,0.3012968130453234
+T4_2020_Summer,2020 Summer,"Constrained_[0,3800]",0.05,2,3,2,0,1,94,75.0,0.3324697666413544
+T4_2020_Summer,2020 Summer,"Constrained_[0,3800]",0.1,2,2,2,0,0,85,30.0,0.3324697666413544
+T4_2020_Summer,2020 Summer,"Constrained_[0,3800]",0.2,2,1,1,1,0,19,-150.0,0.3324697666413544
+T4_2020_Summer,2020 Summer,"Constrained_[0,3800]",0.3,2,1,1,1,0,0,-240.0,0.3324697666413544
+T4_2020_Summer,2020 Summer,"Constrained_[0,3800]",0.5,2,0,0,2,0,0,,0.3324697666413544
+T4_2020_Summer,2020 Summer,Unconstrained,0.05,2,3,2,0,1,94,75.0,0.5992106027578082
+T4_2020_Summer,2020 Summer,Unconstrained,0.1,2,3,2,0,1,89,52.5,0.5992106027578082
+T4_2020_Summer,2020 Summer,Unconstrained,0.2,2,2,2,0,0,85,22.5,0.5992106027578082
+T4_2020_Summer,2020 Summer,Unconstrained,0.3,2,2,2,0,0,84,0.0,0.5992106027578082
+T4_2020_Summer,2020 Summer,Unconstrained,0.5,2,1,1,1,0,2,-60.0,0.5992106027578082
+T5_2021_LateSummer,2021 Late Summer,"Constrained_[0,3800]",0.05,1,1,1,0,0,66,30.0,0.3354129742252939
+T5_2021_LateSummer,2021 Late Summer,"Constrained_[0,3800]",0.1,1,2,1,0,1,17,15.0,0.3354129742252939
+T5_2021_LateSummer,2021 Late Summer,"Constrained_[0,3800]",0.2,1,1,1,0,0,0,15.0,0.3354129742252939
+T5_2021_LateSummer,2021 Late Summer,"Constrained_[0,3800]",0.3,1,1,1,0,0,0,15.0,0.3354129742252939
+T5_2021_LateSummer,2021 Late Summer,"Constrained_[0,3800]",0.5,1,0,0,1,0,0,,0.3354129742252939
+T5_2021_LateSummer,2021 Late Summer,Unconstrained,0.05,1,1,1,0,0,66,30.0,0.5520938660301646
+T5_2021_LateSummer,2021 Late Summer,Unconstrained,0.1,1,2,1,0,1,17,15.0,0.5520938660301646
+T5_2021_LateSummer,2021 Late Summer,Unconstrained,0.2,1,2,1,0,1,12,15.0,0.5520938660301646
+T5_2021_LateSummer,2021 Late Summer,Unconstrained,0.3,1,1,1,0,0,0,15.0,0.5520938660301646
+T5_2021_LateSummer,2021 Late Summer,Unconstrained,0.5,1,1,1,0,0,0,15.0,0.5520938660301646
